@@ -35,7 +35,8 @@ Notes are loaded and saved through owner-authorized endpoints. Topic pages expos
 
 ### Pro extension
 
-[Discourse Bookmark Notes Pro](https://github.com/merefield/discourse-bookmark-notes-pro-ext) is an optional extension available to GitHub Sponsors as a thank-you for supporting ongoing development. Individual sponsors on the $7/month tier receive access and private-repository installation instructions.
+[Bookmark Notes Pro](https://github.com/merefield-pro-extensions/discourse-bookmark-notes-pro-ext) is an optional extension for the free base plugin.
+The private repository includes installation instructions for sponsors.
 
 The Pro extension adds independently configurable features:
 
@@ -44,4 +45,11 @@ The Pro extension adds independently configurable features:
 * Bookmark search extended to include the current user's bookmark titles and personal-note bodies when using `in:bookmarks`.
 * A sortable **Notes** column on topic lists, indicating when the current user has a note on the topic or any of its posts.
 
-**[Sponsor on GitHub to get Bookmark Notes Pro](https://github.com/sponsors/merefield)**
+Pro requires an active [monthly sponsorship on GitHub](https://github.com/sponsors/merefield).
+
+- Individuals and independent communities qualify at **Bronze ($7/month)** or above.
+- Businesses and institutions need **Silver ($40/month)** or above.
+
+If you represent a **business or institution** or sponsor through a GitHub
+organisation, please [contact me](https://meta.discourse.org/u/merefield) by private message on
+Discourse Meta. Include your organisation’s name and the GitHub username to invite.
